@@ -1,0 +1,10 @@
+token.txt
+*.token
+.env
+.env.*
+.dev.vars
+.wrangler/
+node_modules/
+*.bak
+*.bak-*
+src/*.bak*
