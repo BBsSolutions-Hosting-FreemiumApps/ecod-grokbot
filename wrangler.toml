@@ -1,0 +1,13 @@
+name = "ecodorpen-nieuws"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+TITLE = "Ecodorpen Nieuws"
+SUB = "Het laatste nieuws over ecodorpen."
+
+[[kv_namespaces]]
+binding = "KV"
+id = "5f2f3fdd5536461d8e152896505f8b9f"
+# TOKEN is a secret: wrangler secret put TOKEN
